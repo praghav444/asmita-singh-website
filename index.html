@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asmita Singh | SAP PP Consultant &amp; RPA Developer</title>
+  <meta name="description" content="Asmita Singh — English-Japanese Bilingual SAP PP Consultant and Robotic Process Automation Developer with experience at Deloitte Japan and USA.">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+  /* ─────────── TOKENS ─────────── */
+  :root {
+    --ink:     #0d1b2a;
+    --navy:    #1a3550;
+    --blue:    #1d6fa4;
+    --sky:     #3fa9d6;
+    --gold:    #c8902a;
+    --gold-lt: #fdf3e3;
+    --green:   #1a7c5a;
+    --red:     #c0392b;
+    --purple:  #6b3fa0;
+    --light:   #f4f7fb;
+    --mid:     #e2e8f0;
+    --muted:   #64748b;
+    --white:   #ffffff;
+    --shadow:  0 4px 20px rgba(13,27,42,.10);
+    --shadow-sm: 0 2px 8px rgba(13,27,42,.07);
+  }
+
+  /* ─────────── BASE ─────────── */
+  html  { scroll-behavior: smooth; }
+  body  { font-family:'Inter',sans-serif; color:var(--ink); font-size:15px; line-height:1.75; background:#fff; overflow-x:hidden; }
+  ::selection { background:var(--sky); color:#fff; }
+  a { color:var(--blue); }
+
+  /* ─────────── NAVBAR ─────────── */
+  #topNav {
+    background: var(--ink);
+    padding: .55rem 1.5rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,.35);
+  }
+  #topNav .navbar-brand {
+    font-family:'Playfair Display',serif;
+    font-size:1.1rem; color:#fff;
+    letter-spacing:.4px;
+  }
+  #topNav .nav-link {
+    color:rgba(255,255,255,.78) !important;
+    font-size:.84rem; font-weight:500;
+    padding:.45rem 1rem;
+    border-radius:4px;
+    transition: background .18s, color .18s;
+  }
+  #topNav .nav-link:hover,
+  #topNav .nav-link.active { color:#fff !important; background:rgba(255,255,255,.1); }
+  #topNav .dropdown-menu {
+    background:var(--navy);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:8px;
+    padding:.4rem;
+    min-width:210px;
+    box-shadow: 0 8px 28px rgba(0,0,0,.4);
+  }
+  #topNav .dropdown-item {
+    color:rgba(255,255,255,.8);
+    font-size:.83rem; border-radius:5px;
+    padding:.45rem .9rem;
+  }
+  #topNav .dropdown-item:hover { background:rgba(255,255,255,.1); color:#fff; }
+  #topNav .dropdown-divider { border-color:rgba(255,255,255,.12); }
+  #topNav .nav-cv {
+    border:1px solid rgba(255,255,255,.35);
+    border-radius:20px;
+    padding:.35rem 1rem !important;
+    font-size:.8rem !important;
+    margin-left:.5rem;
+  }
+  #topNav .nav-cv:hover { background:var(--sky); border-color:var(--sky); color:#fff !important; }
+  .navbar-toggler { border:1px solid rgba(255,255,255,.25); }
+  .navbar-toggler-icon { filter:invert(1); }
+
+  /* ─────────── HERO ─────────── */
+  #hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg,rgba(13,27,42,.88) 0%,rgba(26,53,80,.80) 100%),
+                url('https://images.unsplash.com/photo-1549692520-acc6669e2f0c?w=1600&q=80') center/cover no-repeat;
+    display:flex; align-items:center;
+    padding: 100px 0 60px;
+  }
+  .hero-name {
+    font-family:'Playfair Display',serif;
+    font-size:3.2rem; color:#fff;
+    line-height:1.15; letter-spacing:.5px;
+  }
+  .hero-title {
+    font-size:1.05rem; color:#90cce8;
+    font-weight:400; letter-spacing:.3px;
+    margin-bottom:1rem;
+  }
+  .hero-bio { color:rgba(255,255,255,.82); font-size:.93rem; line-height:1.85; max-width:600px; }
+  .hero-tag {
+    display:inline-block;
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.2);
+    color:rgba(255,255,255,.88);
+    border-radius:20px; padding:3px 11px;
+    font-size:.76rem; margin:3px 2px;
+  }
+  .profile-wrap {
+    position:relative; display:inline-block;
+  }
+  .profile-ring {
+    width:220px; height:220px; border-radius:50%;
+    object-fit:cover;
+    border:4px solid rgba(255,255,255,.25);
+    box-shadow:0 0 0 8px rgba(61,169,214,.15), 0 16px 48px rgba(0,0,0,.4);
+    background: linear-gradient(135deg,#1a3550,#3fa9d6);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .profile-initials {
+    width:220px; height:220px; border-radius:50%;
+    border:4px solid rgba(255,255,255,.25);
+    box-shadow:0 0 0 8px rgba(61,169,214,.15), 0 16px 48px rgba(0,0,0,.4);
+    background: linear-gradient(135deg,#1a3550,#3fa9d6);
+    display:flex; align-items:center; justify-content:center;
+    font-size:3.5rem; font-weight:700; color:#fff;
+    font-family:'Playfair Display',serif;
+  }
+  .stat-grid { display:flex; gap:1.2rem; flex-wrap:wrap; margin:1.5rem 0; }
+  .stat-box {
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:10px; padding:.6rem 1rem;
+    text-align:center; min-width:80px;
+  }
+  .stat-box .num { font-size:1.4rem; font-weight:700; color:#fff; line-height:1; }
+  .stat-box .lbl { font-size:.7rem; color:rgba(255,255,255,.6); text-transform:uppercase; letter-spacing:.5px; margin-top:2px; }
+  .hero-social a { color:rgba(255,255,255,.65); font-size:1.5rem; margin-right:.7rem; transition:color .2s; }
+  .hero-social a:hover { color:var(--sky); }
+  .btn-hero-primary {
+    background:var(--sky); color:#fff; border:none;
+    border-radius:6px; padding:.55rem 1.4rem; font-size:.87rem; font-weight:600;
+    text-decoration:none; display:inline-block; margin-right:.5rem; margin-top:.5rem;
+    transition:background .2s, transform .15s;
+  }
+  .btn-hero-primary:hover { background:#2a92be; color:#fff; transform:translateY(-1px); }
+  .btn-hero-ghost {
+    background:transparent; color:#fff;
+    border:1px solid rgba(255,255,255,.35);
+    border-radius:6px; padding:.55rem 1.4rem; font-size:.87rem;
+    text-decoration:none; display:inline-block; margin-top:.5rem;
+    transition:background .2s;
+  }
+  .btn-hero-ghost:hover { background:rgba(255,255,255,.1); color:#fff; }
+
+  /* ─────────── SECTION SHELL ─────────── */
+  .sec { padding:72px 0; }
+  .sec-alt { background:var(--light); }
+  .sec-dark { background:var(--ink); color:#fff; }
+  .sec-navy { background:var(--navy); color:#fff; }
+  .sec-title {
+    font-family:'Playfair Display',serif;
+    font-size:1.85rem; color:var(--navy);
+    margin-bottom:.25rem;
+  }
+  .sec-dark .sec-title, .sec-navy .sec-title { color:#fff; }
+  .sec-line { width:48px; height:3px; background:var(--sky); border-radius:2px; margin-bottom:2rem; }
+  .sec-dark .sec-line { background:var(--sky); }
+
+  /* ─────────── EXPERTISE CARDS ─────────── */
+  .theme-card {
+    background:#fff; border-radius:12px;
+    border:1px solid var(--mid);
+    padding:1.8rem 1.4rem; height:100%;
+    box-shadow:var(--shadow-sm);
+    transition:transform .22s, box-shadow .22s;
+  }
+  .theme-card:hover { transform:translateY(-4px); box-shadow:var(--shadow); }
+  .theme-icon {
+    width:52px; height:52px; border-radius:12px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:1.4rem; margin-bottom:1rem;
+  }
+  .theme-card h5 { font-size:.95rem; font-weight:700; color:var(--navy); margin-bottom:.5rem; }
+  .theme-card p  { font-size:.83rem; color:var(--muted); margin:0; }
+
+  /* ─────────── PUBLICATION ─────────── */
+  .pub-entry {
+    display:flex; gap:1rem; align-items:flex-start;
+    padding:1rem 0; border-bottom:1px solid var(--mid);
+  }
+  .pub-entry:last-child { border-bottom:none; }
+  .pub-num {
+    font-size:.78rem; font-weight:700; color:#fff;
+    background:var(--navy); border-radius:50%;
+    width:26px; height:26px; min-width:26px;
+    display:flex; align-items:center; justify-content:center;
+    margin-top:2px;
+  }
+  .pub-body { flex:1; }
+  .pub-body p { margin:0; font-size:.88rem; line-height:1.65; }
+  .pub-body .journal { color:var(--muted); font-style:italic; }
+  .pub-doi { font-size:.78rem; color:var(--blue); text-decoration:none; }
+  .pub-doi:hover { text-decoration:underline; }
+
+  /* ─────────── TIMELINE ─────────── */
+  .tl { position:relative; padding-left:2rem; }
+  .tl::before {
+    content:''; position:absolute; left:7px; top:8px; bottom:8px;
+    width:2px; background:var(--mid);
+  }
+  .tl-item { position:relative; margin-bottom:1.8rem; }
+  .tl-item::before {
+    content:''; position:absolute; left:-1.75rem; top:6px;
+    width:12px; height:12px; border-radius:50%;
+    background:var(--sky); border:2px solid #fff;
+    box-shadow:0 0 0 2px var(--sky);
+  }
+  .tl-item .role  { font-weight:700; color:var(--navy); font-size:.95rem; }
+  .tl-item .org   { font-size:.87rem; color:var(--ink); }
+  .tl-item .period { font-size:.78rem; color:var(--muted); font-style:italic; margin-top:1px; }
+  .tl-item .detail { font-size:.82rem; color:var(--muted); margin-top:4px; }
+  .tl-item ul { font-size:.82rem; color:var(--muted); margin-top:6px; padding-left:1.1rem; }
+  .tl-item ul li { margin-bottom:3px; }
+
+  /* ─────────── CERT CARDS ─────────── */
+  .cert-card {
+    background:#fff; border-radius:10px;
+    border-left:4px solid var(--sky);
+    padding:1rem 1.2rem; box-shadow:var(--shadow-sm);
+    margin-bottom:1rem; height:100%;
+    transition:transform .2s;
+  }
+  .cert-card:hover { transform:translateY(-2px); }
+  .cert-card h6 { font-weight:700; font-size:.88rem; color:var(--navy); margin-bottom:.25rem; }
+  .cert-card .agency { font-size:.78rem; color:var(--muted); }
+  .cert-card .cert-dates { font-size:.75rem; color:var(--muted); margin-top:.25rem; }
+  .cert-badge {
+    font-size:.68rem; font-weight:700; padding:2px 10px;
+    border-radius:20px; display:inline-block;
+  }
+  .cert-active { background:#dcf5e9; color:#155724; }
+  .cert-lang   { background:#e8f0fe; color:#1a3550; }
+
+  /* ─────────── SKILLS CHIPS ─────────── */
+  .skill-chip {
+    display:inline-block; background:var(--light);
+    border:1px solid var(--mid); color:var(--ink);
+    border-radius:20px; padding:3px 12px;
+    font-size:.78rem; margin:3px 2px;
+  }
+
+  /* ─────────── CONTACT ─────────── */
+  .contact-row { display:flex; align-items:flex-start; gap:.75rem; margin-bottom:.85rem; }
+  .contact-icon { color:var(--sky); width:22px; font-size:1rem; margin-top:2px; }
+  .contact-row p { margin:0; font-size:.88rem; color:rgba(255,255,255,.8); }
+  .contact-row a { color:var(--sky); text-decoration:none; }
+  .contact-row a:hover { color:#fff; }
+  .social-lg a {
+    color:rgba(255,255,255,.55); font-size:1.5rem;
+    margin-right:.8rem; transition:color .2s;
+  }
+  .social-lg a:hover { color:#fff; }
+
+  /* ─────────── FOOTER ─────────── */
+  footer {
+    background:#060e17; color:rgba(255,255,255,.35);
+    text-align:center; padding:1.2rem; font-size:.78rem;
+  }
+
+  /* ─────────── UTILITIES ─────────── */
+  .divider { height:1px; background:var(--mid); margin:2rem 0; }
+  .text-sky { color:var(--sky) !important; }
+  .text-gold { color:var(--gold) !important; }
+  .back-to-top {
+    position:fixed; bottom:28px; right:28px;
+    width:40px; height:40px; border-radius:50%;
+    background:var(--sky); color:#fff; border:none;
+    font-size:.9rem; display:flex; align-items:center; justify-content:center;
+    box-shadow:0 4px 14px rgba(0,0,0,.25);
+    opacity:0; pointer-events:none; transition:opacity .3s;
+    z-index:999; cursor:pointer;
+  }
+  .back-to-top.show { opacity:1; pointer-events:auto; }
+
+  @media(max-width:768px) {
+    .hero-name { font-size:2rem; }
+    .profile-initials { width:160px; height:160px; font-size:2.5rem; }
+    .stat-grid { gap:.7rem; }
+    .sec-title { font-size:1.5rem; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<nav id="topNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#hero">A. Singh</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Experience</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#expertise"><i class="fa fa-star fa-fw me-2 text-sky"></i>Core Expertise</a></li>
+            <li><a class="dropdown-item" href="#employment"><i class="fa fa-briefcase fa-fw me-2 text-sky"></i>Employment</a></li>
+            <li><a class="dropdown-item" href="#education"><i class="fa fa-graduation-cap fa-fw me-2 text-sky"></i>Education</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#publication">Publication</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item">
+          <a class="nav-link nav-cv" href="mailto:asmitasingh308@gmail.com">
+            <i class="fa fa-download me-1"></i>Resume
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section id="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-7 order-2 order-lg-1">
+        <p class="mb-2" style="color:#90cce8;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase;font-weight:500;">SAP PP Consultant &amp; RPA Developer · Alabama, USA</p>
+        <h1 class="hero-name">Asmita<br>Singh</h1>
+        <p class="hero-title">SAP S/4HANA &nbsp;·&nbsp; Robotic Process Automation &nbsp;·&nbsp; English–Japanese Bilingual</p>
+
+        <p class="hero-bio">
+          Bilingual (Japanese–English) technology professional specializing in SAP Production Planning,
+          Robotic Process Automation, and data-driven process optimization. Experienced across
+          global consulting engagements with Deloitte in both Japan and the United States,
+          bridging cross-cultural teams and delivering enterprise-scale digital transformation.
+        </p>
+
+        <div class="stat-grid">
+          <div class="stat-box"><div class="num">8+</div><div class="lbl">Yrs Experience</div></div>
+          <div class="stat-box"><div class="num">3</div><div class="lbl">Certifications</div></div>
+          <div class="stat-box"><div class="num">JLPT N2</div><div class="lbl">Japanese</div></div>
+          <div class="stat-box"><div class="num">975</div><div class="lbl">TOEIC Score</div></div>
+        </div>
+
+        <div class="mb-3">
+          <span class="hero-tag">SAP S/4HANA PP</span>
+          <span class="hero-tag">RPA / Automation</span>
+          <span class="hero-tag">Python</span>
+          <span class="hero-tag">Deloitte Consulting</span>
+          <span class="hero-tag">Japanese Bilingual</span>
+          <span class="hero-tag">AWS ML Specialty</span>
+          <span class="hero-tag">Agile / Scrum / Kanban</span>
+        </div>
+
+        <div class="mb-3">
+          <a href="#about" class="btn-hero-primary">View Profile</a>
+          <a href="mailto:asmitasingh308@gmail.com" class="btn-hero-ghost"><i class="fa fa-envelope me-1"></i>Get in Touch</a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/asmita-singh-1892a2134" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://review.opendev.org/q/owner:+Asmita" target="_blank" title="OpenDev Contributions"><i class="fa-brands fa-github"></i></a>
+          <a href="https://ieeexplore.ieee.org/document/7955368" target="_blank" title="IEEE Publication"><i class="fa fa-book-open"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-5 order-1 order-lg-2 text-center">
+        <div class="profile-wrap">
+          <div class="profile-initials">AS</div>
+        </div>
+        <p class="mt-3" style="color:rgba(255,255,255,.55);font-size:.8rem;">
+          <i class="fa fa-map-marker-alt me-1"></i>Alabama, United States<br>
+          <i class="fa fa-language me-1"></i>English &amp; Japanese (JLPT N2)
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section id="about" class="sec">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <h2 class="sec-title">About Me</h2>
+        <div class="sec-line"></div>
+        <p>
+          I am an experienced and bilingual (Japanese–English) <strong>SAP PP Consultant</strong> and
+          <strong>Robotic Process Automation Developer</strong> currently based in Alabama, United States.
+          My career spans enterprise software consulting, intelligent automation, open-source development,
+          and cross-border project delivery across India, Japan, and the United States.
+        </p>
+        <p>
+          At <strong>Deloitte</strong>, I managed end-to-end delivery for global client engagements,
+          serving as the key liaison between international clients and cross-functional teams. My deep
+          understanding of Japanese business culture enabled me to bridge onsite-to-offshore coordination
+          effectively, fostering trust and ensuring consistently successful project outcomes.
+        </p>
+        <p>
+          Prior to Deloitte, I developed sophisticated RPA solutions at Persol Technology Staff in Tokyo,
+          automating mission-critical workflows for a major Japanese telecommunications company using
+          Selenium, Python, Automation Anywhere, and Alteryx. Earlier in my career, I contributed to
+          the <strong>OpenDev (OpenStack)</strong> open-source cloud platform at NTT Data Services,
+          working on the Blazar instance reservation service.
+        </p>
+        <p>
+          I hold a <strong>Bachelor's in Computer Science Engineering</strong> from Savitribai Phule Pune
+          University and have published research in IEEE in the domain of Natural Language Processing.
+        </p>
+      </div>
+      <div class="col-lg-5">
+        <div style="background:var(--light);border-radius:14px;padding:1.8rem;">
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:1rem;">Areas of Expertise</h6>
+          <span class="skill-chip">SAP S/4HANA Production Planning</span>
+          <span class="skill-chip">Robotic Process Automation</span>
+          <span class="skill-chip">SAP Generative AI</span>
+          <span class="skill-chip">Cognitive Automation</span>
+          <span class="skill-chip">Open-Source Development</span>
+          <span class="skill-chip">Cross-cultural Communication</span>
+          <span class="skill-chip">Agile / Scrum / Kanban</span>
+          <span class="skill-chip">Machine Learning (AWS Specialty)</span>
+          <span class="skill-chip">Data Analysis &amp; Visualization</span>
+          <span class="skill-chip">API Development</span>
+          <span class="skill-chip">Cloud Platforms</span>
+          <span class="skill-chip">Japanese (JLPT N2)</span>
+
+          <div class="divider"></div>
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:.8rem;">Technical Skills</h6>
+          <span class="skill-chip"><i class="fa-brands fa-python me-1"></i>Python</span>
+          <span class="skill-chip">Google Apps Script</span>
+          <span class="skill-chip">R</span>
+          <span class="skill-chip">SQL</span>
+          <span class="skill-chip">Selenium</span>
+          <span class="skill-chip">Automation Anywhere</span>
+          <span class="skill-chip">Alteryx</span>
+          <span class="skill-chip">Scikit-learn</span>
+          <span class="skill-chip">Pandas / Numpy</span>
+          <span class="skill-chip">Git / GitHub</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CORE EXPERTISE ══════════════ -->
+<section id="expertise" class="sec sec-alt">
+  <div class="container">
+    <h2 class="sec-title">Core Expertise</h2>
+    <div class="sec-line"></div>
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-3">
+        <div class="theme-card">
+          <div class="theme-icon" style="background:#e8f4fd;">
+            <i class="fa fa-industry" style="color:#1d6fa4;"></i>
+          </div>
+          <h5>SAP PP / S/4HANA</h5>
+          <p>SAP Certified Application Associate in SAP S/4HANA Production Planning and Manufacturing. Providing advisory and implementation services, including RFP development for enterprise clients.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="theme-card">
+          <div class="theme-icon" style="background:#e8f7f0;">
+            <i class="fa fa-robot" style="color:#1a7c5a;"></i>
+          </div>
+          <h5>Robotic Process Automation</h5>
+          <p>Developed RPA robots and cognitive automation solutions to streamline complex business workflows. Expertise in Selenium, Automation Anywhere, Alteryx, Python, and Google Apps Script.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="theme-card">
+          <div class="theme-icon" style="background:#fef9e7;">
+            <i class="fa fa-chart-line" style="color:#c8902a;"></i>
+          </div>
+          <h5>Data Analysis &amp; ML</h5>
+          <p>AWS Certified Machine Learning Specialist. Skilled in data analysis and visualization using Pandas, Numpy, Scikit-learn, Matplotlib, Scipy, and Alteryx. Built tools reducing processing time for large-scale telecom data.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="theme-card">
+          <div class="theme-icon" style="background:#f3e8fe;">
+            <i class="fa fa-users" style="color:#6b3fa0;"></i>
+          </div>
+          <h5>Global Project Delivery</h5>
+          <p>Bilingual (English–Japanese) consultant experienced in managing cross-functional, multi-cultural project teams. Bridged onsite-to-offshore coordination for two major Deloitte Japan client engagements.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ EMPLOYMENT ══════════════ -->
+<section id="employment" class="sec">
+  <div class="container">
+    <h2 class="sec-title">Employment History</h2>
+    <div class="sec-line"></div>
+    <div class="row">
+      <div class="col-lg-10">
+        <div class="tl">
+
+          <div class="tl-item">
+            <div class="role">Consultant — SAP Advisory &amp; Implementation</div>
+            <div class="org">Deloitte Consulting LLP &nbsp;·&nbsp; Alabama, United States</div>
+            <div class="period">March 2025 – October 2025</div>
+            <ul>
+              <li>Provided SAP advisory and implementation services to enterprise clients.</li>
+              <li>Worked on RFP development for SAP solutions.</li>
+            </ul>
+          </div>
+
+          <div class="tl-item">
+            <div class="role">Delivery Consultant</div>
+            <div class="org">Deloitte Tohmatsu akt Co. Ltd &nbsp;·&nbsp; Tokyo, Japan</div>
+            <div class="period">June 2022 – March 2025</div>
+            <ul>
+              <li>Managed end-to-end delivery for two client engagements, serving as a liaison between global clients and cross-functional teams within Deloitte.</li>
+              <li>Defined project scope, objectives, and timelines, ensuring alignment with client expectations and business goals.</li>
+              <li>Leveraged bilingual expertise to bridge cultural gaps and facilitate onsite-to-offshore coordination.</li>
+              <li>Conducted training sessions and provided ongoing support to clients to optimize system utilization.</li>
+              <li>Utilized Agile methodology and project management tools (Redmine) to streamline processes and optimize project outcomes.</li>
+              <li>Implemented quality assurance measures to ensure deliverables met Deloitte's standards of excellence.</li>
+            </ul>
+          </div>
+
+          <div class="tl-item">
+            <div class="role">Robotic Process Automation Developer</div>
+            <div class="org">Persol Technology Staff Co., Ltd. &nbsp;·&nbsp; Tokyo, Japan</div>
+            <div class="period">December 2019 – May 2022</div>
+            <ul>
+              <li>Developed RPA robots to automate routine tasks, increasing efficiency and accuracy using Agile (Kanban) methodology.</li>
+              <li>Implemented cognitive automation solutions to streamline complex processes and workflows.</li>
+              <li>Built tools using Python and Google Apps Script for improving business efficiency and reducing processing time for large-scale data at a major Japanese Telecommunications Company.</li>
+              <li>Conducted RPA development using Selenium, Python, Numpy, Scipy, Scikit-learn, Automation Anywhere, and Alteryx.</li>
+              <li>Collaborated with cross-functional teams to identify RPA implementation opportunities; conducted testing and troubleshooting.</li>
+            </ul>
+          </div>
+
+          <div class="tl-item">
+            <div class="role">Open-Source Developer</div>
+            <div class="org">NTT Data Services &nbsp;·&nbsp; Pune, India</div>
+            <div class="period">July 2017 – November 2019</div>
+            <ul>
+              <li>Contributed to the development of <strong>OpenDev</strong> (formerly OpenStack), an open-source cloud platform.</li>
+              <li>Fixed bugs and developed features for the <strong>Blazar</strong> (instance reservation) service of OpenStack.</li>
+              <li>Conducted API development using Git-based workflows and Agile (Scrum) methodology.</li>
+              <li>Engaged in community discussions and forums to provide support and feedback on open-source projects.</li>
+              <li>OpenDev Contributions: <a href="https://review.opendev.org/q/owner:+Asmita" target="_blank">review.opendev.org/q/owner:+Asmita</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ EDUCATION ══════════════ -->
+<section id="education" class="sec sec-alt">
+  <div class="container">
+    <div class="row g-5">
+
+      <div class="col-lg-6">
+        <h2 class="sec-title">Education</h2>
+        <div class="sec-line"></div>
+        <div class="tl">
+          <div class="tl-item">
+            <div class="role">Bachelor of Engineering, Computer Science</div>
+            <div class="org">Savitribai Phule Pune University, Pune, India</div>
+            <div class="detail" style="margin-top:.4rem;">
+              Published a research paper in <strong>IEEE</strong> in the domain of Natural Language Processing.<br>
+              <a href="https://ieeexplore.ieee.org/document/7955368" target="_blank" style="font-size:.8rem;">
+                <i class="fa fa-link me-1"></i>View IEEE Publication
+              </a>
+            </div>
+            <div class="period">2013 – 2017</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <h2 class="sec-title">Language Proficiency</h2>
+        <div class="sec-line"></div>
+        <div class="tl">
+          <div class="tl-item">
+            <div class="role">TOEIC — 975 / 990</div>
+            <div class="org">English Proficiency</div>
+            <div class="period">Issued June 2022</div>
+          </div>
+          <div class="tl-item">
+            <div class="role">Japanese Language Proficiency Test (JLPT) N2</div>
+            <div class="org">Japanese Proficiency — Certification No: N2A349390J</div>
+            <div class="period">Issued December 2022</div>
+          </div>
+          <div class="tl-item">
+            <div class="role">Business Japanese Proficiency Test — J3 Level</div>
+            <div class="org">Reg. No: 397927894 &nbsp;·&nbsp; Validation No: 711043385</div>
+            <div class="period">Issued June 2021</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CERTIFICATIONS ══════════════ -->
+<section id="certifications" class="sec">
+  <div class="container">
+    <h2 class="sec-title">Licenses &amp; Certifications</h2>
+    <div class="sec-line"></div>
+    <div class="row g-3">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="cert-card" style="border-left-color:#c8902a;">
+          <span class="cert-badge cert-active">Active</span>
+          <h6 class="mt-2">AWS Certified Machine Learning – Specialty</h6>
+          <p class="agency">Amazon Web Services</p>
+          <p class="cert-dates">Issued March 2024 &nbsp;·&nbsp; Expires March 2027</p>
+          <a href="https://www.credly.com/badges/4adf6251-d426-4c40-bf17-14b1697c048f" target="_blank" style="font-size:.78rem;color:var(--blue);text-decoration:none;">
+            <i class="fa fa-certificate me-1"></i>View Credential on Credly
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="cert-card" style="border-left-color:#1d6fa4;">
+          <span class="cert-badge cert-active">Active</span>
+          <h6 class="mt-2">SAP Certified Application Associate</h6>
+          <p class="agency">SAP S/4HANA Production Planning and Manufacturing</p>
+          <p class="cert-dates">Issued February 04, 2024 &nbsp;·&nbsp; Expires September 25, 2026</p>
+          <a href="https://www.credly.com/badges/9b6a4bb6-b6dd-414a-ba19-6de44eae7fbe/publicurl" target="_blank" style="font-size:.78rem;color:var(--blue);text-decoration:none;">
+            <i class="fa fa-certificate me-1"></i>View Credential on Credly
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="cert-card" style="border-left-color:#6b3fa0;">
+          <span class="cert-badge cert-active">Active</span>
+          <h6 class="mt-2">SAP Certified Associate – SAP Generative AI Developer</h6>
+          <p class="agency">SAP</p>
+          <p class="cert-dates">Issued August 30, 2025 &nbsp;·&nbsp; Expires August 31, 2026</p>
+          <a href="https://www.credly.com/badges/9ac20270-9060-4a21-a55c-8bac30713061/publicurl" target="_blank" style="font-size:.78rem;color:var(--blue);text-decoration:none;">
+            <i class="fa fa-certificate me-1"></i>View Credential on Credly
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="cert-card" style="border-left-color:#1a7c5a;">
+          <span class="cert-badge cert-lang">Language</span>
+          <h6 class="mt-2">Japanese Language Proficiency Test – N2 Level</h6>
+          <p class="agency">Japan Foundation &amp; Japan Educational Exchanges and Services</p>
+          <p class="cert-dates">Issued December 2022 &nbsp;·&nbsp; Cert. No: N2A349390J</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="cert-card" style="border-left-color:#3fa9d6;">
+          <span class="cert-badge cert-lang">Language</span>
+          <h6 class="mt-2">TOEIC – 975 / 990</h6>
+          <p class="agency">Educational Testing Service (ETS)</p>
+          <p class="cert-dates">Issued June 2022</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="cert-card" style="border-left-color:#3fa9d6;">
+          <span class="cert-badge cert-lang">Language</span>
+          <h6 class="mt-2">Business Japanese Proficiency Test – J3 Level</h6>
+          <p class="agency">Tokyo Chamber of Commerce and Industry</p>
+          <p class="cert-dates">Issued June 2021 &nbsp;·&nbsp; Reg. No: 397927894</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ SKILLS ══════════════ -->
+<section id="skills" class="sec sec-alt">
+  <div class="container">
+    <h2 class="sec-title">Skills</h2>
+    <div class="sec-line"></div>
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-3">
+        <div style="background:#fff;border-radius:12px;border:1px solid var(--mid);padding:1.5rem;height:100%;box-shadow:var(--shadow-sm);">
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:1rem;"><i class="fa fa-code me-2 text-sky"></i>Programming Languages</h6>
+          <span class="skill-chip"><i class="fa-brands fa-python me-1"></i>Python</span>
+          <span class="skill-chip">Google Apps Script</span>
+          <span class="skill-chip">R</span>
+          <span class="skill-chip">SQL</span>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div style="background:#fff;border-radius:12px;border:1px solid var(--mid);padding:1.5rem;height:100%;box-shadow:var(--shadow-sm);">
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:1rem;"><i class="fa fa-industry me-2 text-sky"></i>SAP Modules</h6>
+          <span class="skill-chip">SAP S/4HANA PP</span>
+          <span class="skill-chip">Production Planning</span>
+          <span class="skill-chip">Manufacturing</span>
+          <span class="skill-chip">SAP Gen AI</span>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div style="background:#fff;border-radius:12px;border:1px solid var(--mid);padding:1.5rem;height:100%;box-shadow:var(--shadow-sm);">
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:1rem;"><i class="fa fa-tasks me-2 text-sky"></i>Project Management</h6>
+          <span class="skill-chip">Agile</span>
+          <span class="skill-chip">Scrum</span>
+          <span class="skill-chip">Kanban</span>
+          <span class="skill-chip">Redmine</span>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div style="background:#fff;border-radius:12px;border:1px solid var(--mid);padding:1.5rem;height:100%;box-shadow:var(--shadow-sm);">
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:1rem;"><i class="fa fa-robot me-2 text-sky"></i>Automation &amp; RPA</h6>
+          <span class="skill-chip">Automation Anywhere</span>
+          <span class="skill-chip">Selenium</span>
+          <span class="skill-chip">Alteryx</span>
+          <span class="skill-chip">UiPath</span>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div style="background:#fff;border-radius:12px;border:1px solid var(--mid);padding:1.5rem;height:100%;box-shadow:var(--shadow-sm);">
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:1rem;"><i class="fa fa-chart-bar me-2 text-sky"></i>Data Analysis &amp; Visualization</h6>
+          <span class="skill-chip">Numpy</span>
+          <span class="skill-chip">Pandas</span>
+          <span class="skill-chip">Scikit-learn</span>
+          <span class="skill-chip">Scipy</span>
+          <span class="skill-chip">Matplotlib</span>
+          <span class="skill-chip">Alteryx</span>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div style="background:#fff;border-radius:12px;border:1px solid var(--mid);padding:1.5rem;height:100%;box-shadow:var(--shadow-sm);">
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:1rem;"><i class="fa fa-laptop-code me-2 text-sky"></i>Development Environments</h6>
+          <span class="skill-chip">PyCharm</span>
+          <span class="skill-chip">Anaconda</span>
+          <span class="skill-chip">Jupyter Notebook</span>
+          <span class="skill-chip">Google Colab</span>
+          <span class="skill-chip">Replit</span>
+          <span class="skill-chip">Git / GitHub</span>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div style="background:#fff;border-radius:12px;border:1px solid var(--mid);padding:1.5rem;height:100%;box-shadow:var(--shadow-sm);">
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:1rem;"><i class="fa fa-cloud me-2 text-sky"></i>Cloud &amp; Open-Source</h6>
+          <span class="skill-chip">AWS</span>
+          <span class="skill-chip">OpenStack / OpenDev</span>
+          <span class="skill-chip">Blazar</span>
+          <span class="skill-chip">API Development</span>
+          <span class="skill-chip">Git Workflows</span>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div style="background:#fff;border-radius:12px;border:1px solid var(--mid);padding:1.5rem;height:100%;box-shadow:var(--shadow-sm);">
+          <h6 style="font-weight:700;color:var(--navy);margin-bottom:1rem;"><i class="fa fa-language me-2 text-sky"></i>Languages</h6>
+          <span class="skill-chip">English (Native / TOEIC 975)</span>
+          <span class="skill-chip">Japanese (JLPT N2)</span>
+          <span class="skill-chip">Business Japanese (J3)</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ PUBLICATION ══════════════ -->
+<section id="publication" class="sec">
+  <div class="container">
+    <div class="row align-items-end mb-3">
+      <div class="col">
+        <h2 class="sec-title">Publication</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="col-auto">
+        <a href="https://ieeexplore.ieee.org/document/7955368" target="_blank" style="font-size:.82rem;color:var(--blue);text-decoration:none;">
+          <i class="fa fa-book-open me-1"></i>IEEE Xplore
+        </a>
+      </div>
+    </div>
+
+    <div class="col-lg-10">
+      <div class="pub-entry">
+        <div class="pub-num">1</div>
+        <div class="pub-body">
+          <p>
+            Singh, A., et al. (2017). <strong>Natural Language Processing-based research paper.</strong>
+            <span class="journal">IEEE Xplore</span>. Published in the domain of Natural Language Processing
+            as part of Bachelor's in Computer Science Engineering at Savitribai Phule Pune University.
+            <a href="https://ieeexplore.ieee.org/document/7955368" target="_blank" class="pub-doi ms-2">
+              <i class="fa fa-link"></i> DOI: 10.1109/ICCUBEA.2016.7955368
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section id="contact" class="sec sec-dark">
+  <div class="container">
+    <div class="row g-5">
+
+      <div class="col-lg-6">
+        <h2 class="sec-title">Get in Touch</h2>
+        <div class="sec-line"></div>
+        <p style="color:rgba(255,255,255,.65);font-size:.9rem;margin-bottom:1.8rem;">
+          Open to consulting engagements, full-time opportunities, SAP implementation projects,
+          and RPA/automation initiatives. Feel free to reach out via email or LinkedIn.
+        </p>
+
+        <div class="contact-row">
+          <i class="fa fa-user contact-icon"></i>
+          <p>Asmita Singh</p>
+        </div>
+        <div class="contact-row">
+          <i class="fa fa-map-marker-alt contact-icon"></i>
+          <p>Alabama, United States</p>
+        </div>
+        <div class="contact-row">
+          <i class="fa fa-envelope contact-icon"></i>
+          <p><a href="mailto:asmitasingh308@gmail.com">asmitasingh308@gmail.com</a></p>
+        </div>
+        <div class="contact-row">
+          <i class="fa fa-phone contact-icon"></i>
+          <p>+1 205-790-8220</p>
+        </div>
+        <div class="contact-row">
+          <i class="fa-brands fa-linkedin contact-icon"></i>
+          <p><a href="https://www.linkedin.com/in/asmita-singh-1892a2134" target="_blank">linkedin.com/in/asmita-singh-1892a2134</a></p>
+        </div>
+
+        <div class="social-lg mt-3">
+          <a href="https://www.linkedin.com/in/asmita-singh-1892a2134" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://review.opendev.org/q/owner:+Asmita" target="_blank" title="OpenDev Contributions"><i class="fa-brands fa-github"></i></a>
+          <a href="https://ieeexplore.ieee.org/document/7955368" target="_blank" title="IEEE Publication"><i class="fa fa-book-open"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-5 offset-lg-1">
+        <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:1.8rem;">
+          <h6 style="color:#fff;font-weight:700;margin-bottom:1.2rem;">Quick Links</h6>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem;">
+            <a href="#expertise" style="background:rgba(255,255,255,.08);border-radius:8px;padding:.7rem 1rem;color:rgba(255,255,255,.8);text-decoration:none;font-size:.82rem;transition:background .2s;" onmouseover="this.style.background='rgba(255,255,255,.15)'" onmouseout="this.style.background='rgba(255,255,255,.08)'">
+              <i class="fa fa-star me-2 text-sky"></i>Core Expertise
+            </a>
+            <a href="#employment" style="background:rgba(255,255,255,.08);border-radius:8px;padding:.7rem 1rem;color:rgba(255,255,255,.8);text-decoration:none;font-size:.82rem;transition:background .2s;" onmouseover="this.style.background='rgba(255,255,255,.15)'" onmouseout="this.style.background='rgba(255,255,255,.08)'">
+              <i class="fa fa-briefcase me-2 text-sky"></i>Employment
+            </a>
+            <a href="#certifications" style="background:rgba(255,255,255,.08);border-radius:8px;padding:.7rem 1rem;color:rgba(255,255,255,.8);text-decoration:none;font-size:.82rem;" onmouseover="this.style.background='rgba(255,255,255,.15)'" onmouseout="this.style.background='rgba(255,255,255,.08)'">
+              <i class="fa fa-certificate me-2 text-sky"></i>Certifications
+            </a>
+            <a href="#skills" style="background:rgba(255,255,255,.08);border-radius:8px;padding:.7rem 1rem;color:rgba(255,255,255,.8);text-decoration:none;font-size:.82rem;" onmouseover="this.style.background='rgba(255,255,255,.15)'" onmouseout="this.style.background='rgba(255,255,255,.08)'">
+              <i class="fa fa-code me-2 text-sky"></i>Skills
+            </a>
+            <a href="#publication" style="background:rgba(255,255,255,.08);border-radius:8px;padding:.7rem 1rem;color:rgba(255,255,255,.8);text-decoration:none;font-size:.82rem;" onmouseover="this.style.background='rgba(255,255,255,.15)'" onmouseout="this.style.background='rgba(255,255,255,.08)'">
+              <i class="fa fa-book-open me-2 text-sky"></i>Publication
+            </a>
+            <a href="mailto:asmitasingh308@gmail.com" style="background:rgba(255,255,255,.08);border-radius:8px;padding:.7rem 1rem;color:rgba(255,255,255,.8);text-decoration:none;font-size:.82rem;" onmouseover="this.style.background='rgba(255,255,255,.15)'" onmouseout="this.style.background='rgba(255,255,255,.08)'">
+              <i class="fa fa-envelope me-2 text-sky"></i>Send Email
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>&copy; 2026 Asmita Singh &nbsp;·&nbsp; SAP PP Consultant &amp; RPA Developer &nbsp;·&nbsp; Built with Bootstrap 5</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fa fa-chevron-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Back-to-top visibility
+  window.addEventListener('scroll', () => {
+    document.getElementById('backTop').classList.toggle('show', window.scrollY > 400);
+  });
+
+  // Active nav on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('#topNav .nav-link[href^="#"]');
+  window.addEventListener('scroll', () => {
+    let cur = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
+    navLinks.forEach(a => {
+      a.classList.remove('active');
+      if (a.getAttribute('href') === '#' + cur) a.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
